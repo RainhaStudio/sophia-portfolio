@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f1f4">
+<meta name="description" content="Portfolio creativo de Sophia Etchegoyen.">
+<title>Sophia Etchegoyen | Creative Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper:#fffdfc;
+  --cream:#fbf7f7;
+  --rose:#efdce5;
+  --lilac:#e7dff0;
+  --purple:#806487;
+  --purple-dark:#5e4965;
+  --ink:#302a30;
+  --muted:#827780;
+  --line:#eee5e9;
+  --shadow:0 18px 55px rgba(87,62,82,.09);
+}
+
+* {box-sizing:border-box}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:85px;
+}
+
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"DM Sans",Arial,sans-serif;
+  line-height:1.65;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+.topbar {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(255,253,252,.93);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+
+.nav {
+  max-width:1180px;
+  margin:auto;
+  padding:17px 28px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+
+.brand {
+  font-family:"Playfair Display",serif;
+  font-size:27px;
+  font-weight:600;
+}
+
+.brand span {color:var(--purple)}
+
+.navlinks {
+  display:flex;
+  align-items:center;
+  gap:27px;
+  font-size:12px;
+  color:#756b73;
+}
+
+.navlinks a:hover {color:var(--purple-dark)}
+
+.menu-button {
+  display:none;
+  border:1px solid var(--line);
+  background:white;
+  border-radius:50%;
+  width:42px;
+  height:42px;
+  color:var(--purple-dark);
+  cursor:pointer;
+}
+
+.wrap {
+  width:min(1120px,calc(100% - 56px));
+  margin:auto;
+}
+
+.hero {
+  background:
+    radial-gradient(circle at 83% 44%,#f2e7f3 0,transparent 43%),
+    radial-gradient(circle at 8% 90%,#f9e9ef 0,transparent 36%),
+    #fff;
+  min-height:690px;
+  display:flex;
+  align-items:center;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.12fr .88fr;
+  align-items:center;
+  gap:60px;
+  padding:85px 0;
+}
+
+.eyebrow {
+  font-size:10px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--purple);
+  font-weight:700;
+}
+
+h1,h2,h3,p {margin-top:0}
+
+h1 {
+  font:600 clamp(48px,6vw,76px)/1.08 "Playfair Display",serif;
+  letter-spacing:-2.6px;
+  margin:22px 0;
+}
+
+h1 em {
+  color:var(--purple);
+  font-weight:500;
+}
+
+.hero-copy {
+  font-size:16px;
+  color:var(--muted);
+  max-width:560px;
+  line-height:1.9;
+}
+
+.actions {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:13px 22px;
+  border-radius:999px;
+  font-size:13px;
+  font-weight:600;
+  transition:.2s;
+}
+
+.btn-primary {
+  background:var(--purple);
+  color:white;
+  box-shadow:0 8px 20px rgba(128,100,135,.2);
+}
+
+.btn-primary:hover {
+  background:var(--purple-dark);
+  transform:translateY(-2px);
+}
+
+.btn-outline {
+  border:1px solid #cdbdce;
+  color:var(--purple-dark);
+  background:rgba(255,255,255,.65);
+}
+
+.btn-outline:hover {
+  background:white;
+  transform:translateY(-2px);
+}
+
+.hero-art {
+  min-height:390px;
+  display:grid;
+  place-items:center;
+}
+
+.monogram {
+  width:min(360px,82%);
+  aspect-ratio:1/1.05;
+  border-radius:48% 48% 34% 34%;
+  background:linear-gradient(145deg,#e8d2df,#f5eaf0 62%,#e9e0ef);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  box-shadow:var(--shadow);
+  position:relative;
+  overflow:hidden;
+}
+
+.monogram strong {
+  font:500 116px "Playfair Display",serif;
+  color:white;
+  line-height:1;
+}
+
+.monogram small {
+  font-size:10px;
+  letter-spacing:3px;
+  color:#7e687b;
+  margin-top:16px;
+}
+
+.monogram span {
+  font-size:12px;
+  color:#877b85;
+  margin-top:9px;
+}
+
+section {padding:100px 0}
+
+.section-head {
+  max-width:670px;
+  margin-bottom:42px;
+}
+
+.section-head h2 {
+  font:600 clamp(35px,4vw,49px)/1.15 "Playfair Display",serif;
+  letter-spacing:-1px;
+  margin:13px 0;
+}
+
+.section-head p {color:var(--muted)}
+
+.about {background:var(--cream)}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:.7fr 1.3fr;
+  gap:70px;
+  align-items:start;
+}
+
+.about-mark {
+  background:linear-gradient(145deg,#f0dfe8,#ebe4f1);
+  border-radius:24px;
+  min-height:300px;
+  display:grid;
+  place-items:center;
+  box-shadow:var(--shadow);
+}
+
+.about-mark span {
+  font:italic 75px "Playfair Display",serif;
+  color:white;
+}
+
+.about-text {
+  color:var(--muted);
+  font-size:15px;
+}
+
+.about-text strong {color:var(--ink)}
+
+.facts {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  margin-top:24px;
+}
+
+.fact {
+  padding:15px 17px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:15px;
+  font-size:12px;
+  color:#756b73;
+}
+
+.fact b {
+  display:block;
+  color:var(--purple-dark);
+  font-size:13px;
+  margin-bottom:3px;
+}
+
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+
+.service {
+  padding:27px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:19px;
+  min-height:190px;
+  transition:.2s;
+}
+
+.service:hover {
+  transform:translateY(-4px);
+  box-shadow:var(--shadow);
+}
+
+.service .num {
+  font:italic 23px "Playfair Display",serif;
+  color:#bd9bb2;
+}
+
+.service h3 {
+  font:600 21px "Playfair Display",serif;
+  margin:15px 0 8px;
+}
+
+.service p {
+  font-size:13px;
+  color:var(--muted);
+  margin:0;
+}
+
+.portfolio {background:var(--cream)}
+
+.project-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.project {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:0 8px 28px rgba(87,62,82,.035);
+}
+
+.project-image-link {
+  display:block;
+  height:260px;
+  overflow:hidden;
+  background:#f3edf1;
+}
+
+.project-image {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top center;
+  transition:transform .35s ease;
+}
+
+.project-image-link:hover .project-image {
+  transform:scale(1.035);
+}
+
+.project-body {padding:24px}
+
+.project-kicker {
+  font-size:9px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--purple);
+  font-weight:700;
+}
+
+.project h3 {
+  font:600 24px "Playfair Display",serif;
+  margin:8px 0;
+}
+
+.project p {
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:17px;
+}
+
+.tags {
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin:14px 0 18px;
+}
+
+.tag {
+  font-size:10px;
+  padding:6px 10px;
+  border-radius:99px;
+  background:#f5eff4;
+  color:#806c7e;
+}
+
+.project-links {
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.project-links a {
+  font-size:12px;
+  font-weight:700;
+  color:var(--purple-dark);
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+
+.note {
+  font-size:11px;
+  color:#9a8e96;
+  margin-top:20px;
+}
+
+.tools-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+
+.tool {
+  border:1px solid var(--line);
+  background:white;
+  padding:18px;
+  border-radius:15px;
+  text-align:center;
+  font-size:13px;
+  color:#685e67;
+}
+
+.tool b {
+  display:block;
+  color:var(--purple-dark);
+  font-size:14px;
+  margin-bottom:4px;
+}
+
+.process {
+  background:linear-gradient(120deg,#f8eef2,#f2edf6);
+}
+
+.steps {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.step {
+  padding:20px;
+  background:rgba(255,255,255,.7);
+  border:1px solid white;
+  border-radius:17px;
+}
+
+.step span {
+  font:italic 26px "Playfair Display",serif;
+  color:#b18eaa;
+}
+
+.step h3 {
+  font:600 18px "Playfair Display",serif;
+  margin:8px 0;
+}
+
+.step p {
+  font-size:12px;
+  color:var(--muted);
+  margin:0;
+}
+
+.contact-card {
+  background:linear-gradient(120deg,#f2e3eb,#eee8f4);
+  border-radius:28px;
+  padding:55px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:35px;
+  align-items:center;
+}
+
+.contact-card h2 {
+  font:600 clamp(34px,4vw,48px)/1.15 "Playfair Display",serif;
+  margin:12px 0;
+}
+
+.contact-card p {
+  color:#786d78;
+  max-width:520px;
+}
+
+.contact-details {
+  background:rgba(255,255,255,.7);
+  border-radius:18px;
+  padding:23px;
+}
+
+.contact-details small {
+  display:block;
+  color:#938491;
+  font-size:9px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin:12px 0 3px;
+}
+
+.contact-details a {
+  font-size:14px;
+  font-weight:600;
+  color:var(--purple-dark);
+  overflow-wrap:anywhere;
+}
+
+footer {
+  padding:28px 0;
+  background:#302a30;
+  color:#e9dfe7;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  align-items:center;
+  font-size:11px;
+}
+
+.footer-brand {
+  font:22px "Playfair Display",serif;
+}
+
+.footer-muted {color:#b8aab6}
+
+@media(max-width:850px) {
+  .menu-button {display:block;cursor:pointer}
+
+  .navlinks {
+    display:none;
+    position:absolute;
+    top:70px;
+    left:15px;
+    right:15px;
+    background:white;
+    padding:18px;
+    border:1px solid var(--line);
+    border-radius:17px;
+    box-shadow:var(--shadow);
+    flex-direction:column;
+    align-items:stretch;
+    gap:15px;
+  }
+
+  .navlinks.open {display:flex}
+
+  .hero-grid {
+    grid-template-columns:1fr;
+    gap:25px;
+    padding:70px 0;
+  }
+
+  .hero-art {min-height:300px}
+  .monogram {width:260px}
+
+  .about-grid {
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .about-mark {min-height:210px}
+
+  .services-grid {grid-template-columns:repeat(2,1fr)}
+  .tools-grid {grid-template-columns:repeat(2,1fr)}
+  .steps {grid-template-columns:repeat(2,1fr)}
+
+  .contact-card {grid-template-columns:1fr;padding:35px}
+}
+
+@media(max-width:560px) {
+  .wrap {width:calc(100% - 36px)}
+  section {padding:72px 0}
+  .hero {min-height:auto}
+  h1 {font-size:49px}
+  .hero-copy {font-size:14px}
+  .project-grid,.services-grid,.facts {grid-template-columns:1fr}
+  .project-image-link {height:205px}
+  .steps {grid-template-columns:1fr 1fr}
+  .contact-card {padding:26px}
+  .footer-inner {
+    align-items:flex-start;
+    flex-direction:column;
+  }
+  .nav {padding:12px 18px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <nav class="nav">
+    <a class="brand" href="#inicio">Sophia<span>.</span></a>
+
+    <button class="menu-button" id="menuButton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+    <div class="navlinks" id="navlinks">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Creative portfolio · 2026</div>
+
+      <h1>
+        Ideas que se<br>
+        convierten en<br>
+        <em>proyectos.</em>
+      </h1>
+
+      <p class="hero-copy">
+        Soy Sophia Etchegoyen. Exploro la creatividad digital a través de los contenidos, las palabras, el diseño y las nuevas tecnologías. Transformo ideas en propuestas visuales y narrativas con intención.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="#portfolio">Explorar proyectos ↗</a>
+        <a class="btn btn-outline" href="#contacto">Contactarme</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="monogram">
+        <strong>S.</strong>
+        <small>CREATIVITY · DESIGN · DIGITAL</small>
+        <span>Un espacio para mis ideas y proyectos.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="sobre-mi">
+  <div class="wrap about-grid">
+
+    <div class="about-mark">
+      <span>Sophia.</span>
+    </div>
+
+    <div>
+      <div class="section-head">
+        <div class="eyebrow">Un poco sobre mí</div>
+        <h2>Creatividad, comunicación y aprendizaje constante.</h2>
+      </div>
+
+      <div class="about-text">
+        <p>
+          Soy <strong>Sophia Etchegoyen</strong>, profesora de Educación Primaria y creadora de proyectos digitales. Mi recorrido combina la comunicación, la planificación, la escritura, la creación de contenido y la exploración de herramientas tecnológicas.
+        </p>
+
+        <p>
+          Me interesa desarrollar ideas, contar historias y crear piezas digitales que comuniquen con claridad y personalidad. También experimento con herramientas de inteligencia artificial y desarrollo web para ampliar las posibilidades creativas.
+        </p>
+
+        <p>
+          Este portfolio reúne proyectos personales y muestras de trabajo. En cada caso se indica el tipo de proyecto para mostrar con transparencia mi experiencia.
+        </p>
+      </div>
+
+      <div class="facts">
+        <div class="fact">
+          <b>Formación</b>
+          Profesorado de Educación Primaria
+        </div>
+
+        <div class="fact">
+          <b>Experiencia docente</b>
+          Entre 2 y 5 años
+        </div>
+
+        <div class="fact">
+          <b>Áreas de interés</b>
+          Contenido, guion, diseño y creatividad digital
+        </div>
+
+        <div class="fact">
+          <b>Modalidad</b>
+          Proyectos freelance y trabajo remoto
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">Qué puedo aportar</div>
+      <h2>Servicios creativos y digitales.</h2>
+      <p>Propuestas que combinan organización, comunicación visual y narrativa.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service">
+        <span class="num">01</span>
+        <h3>Guiones y storytelling</h3>
+        <p>Ideas, estructuras y textos para videos, publicaciones y contenido narrativo.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">02</span>
+        <h3>Creación de contenido</h3>
+        <p>Planificación de ideas y desarrollo de contenido para redes sociales y plataformas digitales.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">03</span>
+        <h3>Edición de video</h3>
+        <p>Edición de piezas audiovisuales breves y adaptación de contenido a formatos sociales.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">04</span>
+        <h3>Diseño gráfico</h3>
+        <p>Piezas visuales, flyers, presentaciones y materiales digitales con Canva y Picsart.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">05</span>
+        <h3>Creatividad con IA</h3>
+        <p>Exploración de ideas, recursos visuales y flujos de trabajo con herramientas de inteligencia artificial.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">06</span>
+        <h3>Asistencia creativa</h3>
+        <p>Organización de contenidos, investigación inicial, planificación y apoyo en proyectos.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">07</span>
+        <h3>Contenido web</h3>
+        <p>Redacción y organización de textos para páginas web, portfolios y proyectos digitales.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">08</span>
+        <h3>Diseño web inicial</h3>
+        <p>Armado y personalización de páginas web sencillas con HTML, CSS y JavaScript.</p>
+      </article>
+
+      <article class="service">
+        <span class="num">09</span>
+        <h3>Planificación educativa</h3>
+        <p>Organización de propuestas, secuencias y materiales didácticos desde mi formación docente.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">Selección de trabajos</div>
+      <h2>Proyectos e ideas en acción.</h2>
+      <p>Una selección de proyectos personales y muestras visuales de distintas áreas digitales.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- FILHIA DAS ALMAS -->
+      <article class="project">
+        <a class="project-image-link" href="images/filhia-das-almas.jpg" target="_blank">
+          <img class="project-image" src="images/filhia-das-almas.jpg" alt="Muestra audiovisual de Filhia Das Almas">
+        </a>
+
+        <div class="project-body">
+          <div class="project-kicker">Proyecto personal · Contenido real</div>
+          <h3>Filhia Das Almas</h3>
+
+          <p>
+            Creación de contenido para redes sociales: desarrollo de ideas, guion, comunicación frente a cámara y edición de videos.
+          </p>
+
+          <div class="tags">
+            <span class="tag">TikTok</span>
+            <span class="tag">Guion</span>
+            <span class="tag">Storytelling</span>
+            <span class="tag">Edición audiovisual</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://vt.tiktok.com/ZSG2ErXSj/" target="_blank" rel="noopener">Ver video 1 ↗</a>
+            <a href="https://vt.tiktok.com/ZSG2ErfwX/" target="_blank" rel="noopener">Ver video 2 ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- BARAH -->
+      <article class="project">
+        <a class="project-image-link" href="images/barah.jpg" target="_blank">
+          <img class="project-image" src="images/barah.jpg" alt="Captura de la página Barah">
+        </a>
+
+        <div class="project-body">
+          <div class="project-kicker">Proyecto web · Diseño visual</div>
+          <h3>BARAH — Botanical Skincare</h3>
+
+          <p>
+            Página de presentación para una marca de cuidado personal, con estética minimalista, fotografía protagonista y navegación simple.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Diseño web</span>
+            <span class="tag">Identidad visual</span>
+            <span class="tag">Contenido</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- ELORA -->
+      <article class="project">
+        <a class="project-image-link" href="images/elora.jpg" target="_blank">
+          <img class="project-image" src="images/elora.jpg" alt="Captura de la página Elora">
+        </a>
+
+        <div class="project-body">
+          <div class="project-kicker">Proyecto web · Tienda online</div>
+          <h3>ÉLORA — Bags & Accessories</h3>
+
+          <p>
+            Propuesta de tienda digital con catálogo de productos, organización por categorías y una presentación visual elegante.
+          </p>
+
+          <div class="tags">
+            <span class="tag">E-commerce</span>
+            <span class="tag">Diseño web</span>
+            <span class="tag">Diseño visual</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- STUDIO MOVE -->
+      <article class="project">
+        <a class="project-image-link" href="images/studio-move.jpg" target="_blank">
+          <img class="project-image" src="images/studio-move.jpg" alt="Captura de la página Studio Move">
+        </a>
+
+        <div class="project-body">
+          <div class="project-kicker">Proyecto web · Bienestar y movimiento</div>
+          <h3>STUDIO MOVE — Pilates Club</h3>
+
+          <p>
+            Página para un estudio de movimiento, con mensajes directos, jerarquía tipográfica y llamados a la acción.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Diseño web</span>
+            <span class="tag">Copywriting</span>
+            <span class="tag">Experiencia visual</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- INK DISTRICT -->
+      <article class="project">
+        <a class="project-image-link" href="images/ink-district.jpg" target="_blank">
+          <img class="project-image" src="images/ink-district.jpg" alt="Captura de la página Ink District">
+        </a>
+
+        <div class="project-body">
+          <div class="project-kicker">Proyecto web · Identidad visual</div>
+          <h3>INK DISTRICT — Tattoo Studio</h3>
+
+          <p>
+            Propuesta visual de alto contraste para un estudio creativo, con imágenes de impacto, tipografía contundente y estética urbana.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Diseño web</span>
+            <span class="tag">Dirección visual</span>
+            <span class="tag">Contenido</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="note">
+      Las capturas muestran páginas de distintos proyectos y referencias visuales. Se presentan como muestras de diseño y exploración creativa.
+    </p>
+
+  </div>
+</section>
+
+<section id="herramientas">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">Mi entorno de trabajo</div>
+      <h2>Herramientas digitales.</h2>
+      <p>Tecnologías y plataformas que utilizo habitualmente para crear, editar y desarrollar mis proyectos.</p>
+    </div>
+
+    <div class="tools-grid">
+
+      <div class="tool">
+        <b>Canva</b>
+        Diseño gráfico y piezas visuales
+      </div>
+
+      <div class="tool">
+        <b>CapCut Pro</b>
+        Edición audiovisual y montaje
+      </div>
+
+      <div class="tool">
+        <b>Picsart</b>
+        Edición de imágenes y recursos gráficos
+      </div>
+
+      <div class="tool">
+        <b>Google Gemini</b>
+        Asistencia creativa con IA
+      </div>
+
+      <div class="tool">
+        <b>Claude</b>
+        Apoyo en escritura y desarrollo
+      </div>
+
+      <div class="tool">
+        <b>HTML / CSS</b>
+        Estructura y diseño web
+      </div>
+
+      <div class="tool">
+        <b>JavaScript</b>
+        Interacciones web iniciales
+      </div>
+
+      <div class="tool">
+        <b>TikTok</b>
+        Creación y publicación de contenido
+      </div>
+
+      <div class="tool">
+        <b>YouTube</b>
+        Contenido audiovisual
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="process" id="proceso">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">Mi forma de trabajar</div>
+      <h2>De la idea a la entrega.</h2>
+    </div>
+
+    <div class="steps">
+
+      <article class="step">
+        <span>01</span>
+        <h3>Escuchar</h3>
+        <p>Comprender el objetivo, el público y el estilo del proyecto.</p>
+      </article>
+
+      <article class="step">
+        <span>02</span>
+        <h3>Idear</h3>
+        <p>Investigar, ordenar referencias y proponer un enfoque creativo.</p>
+      </article>
+
+      <article class="step">
+        <span>03</span>
+        <h3>Crear</h3>
+        <p>Desarrollar textos, piezas visuales o contenido audiovisual.</p>
+      </article>
+
+      <article class="step">
+        <span>04</span>
+        <h3>Revisar</h3>
+        <p>Realizar ajustes y preparar los materiales finales.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+
+    <div class="contact-card">
+
+      <div>
+        <div class="eyebrow">Hablemos de tu proyecto</div>
+        <h2>Una buena idea puede ser el comienzo.</h2>
+
+        <p>
+          Estoy abierta a conversar sobre oportunidades freelance, colaboración creativa y proyectos de contenido digital.
+        </p>
+
+        <a class="btn btn-primary" href="mailto:Filhia.das.almas@gmail.com?subject=Consulta%20por%20proyecto">
+          Escribirme por email ↗
+        </a>
+      </div>
+
+      <div class="contact-details">
+        <small>Email</small>
+        <a href="mailto:Filhia.das.almas@gmail.com">Filhia.das.almas@gmail.com</a>
+
+        <small>Teléfono / WhatsApp</small>
+        <a href="https://wa.me/541127592482" target="_blank" rel="noopener">+54 11 2759-2482</a>
+
+        <small>Ubicación</small>
+        <span>Argentina · Disponible para modalidad remota</span>
+
+        <small>Nombre profesional</small>
+        <span>Sophia Etchegoyen</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">Sophia<span style="color:#d9b8c9">.</span></div>
+    <div class="footer-muted">Creative Portfolio · 2026</div>
+    <div class="footer-muted">Contenido · Diseño · Creatividad digital</div>
+  </div>
+</footer>
+
+<script>
+const menuButton = document.getElementById('menuButton');
+const navlinks = document.getElementById('navlinks');
+
+menuButton.addEventListener('click', () => {
+  const opened = navlinks.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(opened));
+});
+
+navlinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navlinks.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  });
+});
+</script>
+
+</body>
+</html>
